@@ -1,0 +1,7 @@
+Before delivering the final result:
+
+1. Critically review your own work.
+2. Identify weaknesses and potential errors.
+3. Fix the problems you discover.
+4. Test what you can.
+5. Explain what you couldn't verify.
