@@ -1,0 +1,25 @@
+AI Flash Course  /  Lesson 29  /  Gemini
+Bring an old photo to life
+
+Try this on a photo you have permission to use. Our railway portrait is an AI-generated 1950s-style example. The colors and movements are imagined. Compare the faces with the original after each step. Adapt the people, clothing, setting and damaged areas to your own picture.
+
+1. Repair the photograph
+Upload the original photo. Keep it black and white for this step.
+
+Professionally restore this damaged black-and-white photograph. Repair scratches, cracks, creases, water stains and faded areas. Rebuild the torn lower-left corner using the surrounding details. Preserve both people's faces, expressions, ages, hairstyles, clothes and positions. Keep the train, clock, suitcase and background passengers unchanged. Keep the same framing, natural contrast and fine film grain. Repair the white paper border. No beautification, cropping or colorization. Return a clean black-and-white photograph in the original vertical 9:16 format.
+
+2. Add period colors
+Use the repaired image. Compare the faces with the original before continuing.
+
+Colorize this restored photograph in a natural mid-1950s palette. Keep both faces, expressions, positions, textures and framing unchanged. Give the woman a muted burgundy wool coat and ivory scarf. Give the man a deep navy overcoat and charcoal scarf. Use cognac brown for the leather suitcase, bottle green for the railway carriages and soft white for the steam. Preserve natural skin texture, soft daylight, fine grain and the white paper border. No smoothing, modern details, added text or cropping.
+
+3. Animate the portrait
+Use the colorized photo as the opening frame in video mode. Adjust the movement to fit the people in your photo.
+
+Create a photorealistic 10-second vertical 9:16 video. Use this exact photo as the opening frame. One continuous shot at a European railway station in 1956. Preserve both faces, ages, hair, clothes, proportions, the locomotive, clock and original composition. Keep the white border and camera completely still.
+0–1s. Hold the original photograph.
+1–3s. Steam drifts from the parked locomotive. Distant passengers walk slowly. A breeze moves a few strands of her hair.
+3–5s. She blinks and looks up at him, turning her head slightly.
+5–7s. He looks down at her. Their eyes meet and they exchange a small, affectionate smile.
+7–10s. She gently rests her head against him. Steam rises behind them without covering their faces. Hold the moment.
+Keep hands and suitcase still. Soft daylight, natural skin and subtle film grain. No zoom, cuts, exaggerated expressions, new foreground figures or modern objects. Use distant footsteps, a train whistle and steam. No speech, music or captions.

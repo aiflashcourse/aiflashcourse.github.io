@@ -1,0 +1,94 @@
+AI Flash Course  /  Lesson 28  /  Gemini
+Two photos, one hypercar
+
+Upload a BMW M5 photo first and an F-22 photo second. Use the images you have permission to share. For the video, upload only the finished car image.
+
+1. Design the car
+Keep the BMW paint and headlights. Borrow the jet’s angles for the side intakes.
+
+A single vertical 9:16 editorial PHOTOGRAPH of an original, production-ready, mid-engined two-seat BMW hypercar at the threshold of a beautiful aircraft hangar at dusk. The priority is completely believable street-legal European hypercar proportions. Shoot from 85 cm above the ground using a 65mm lens from well back, front three-quarter angle favoring the side profile, about 30 degrees from broadside. Nose pointing left. See both near wheels clearly. Keep the ENTIRE car in frame with 6 percent clear margin on either side. Car centered at 56% frame height. No cropping. 
+
+Design a real physical two-door coupe with a 4650mm length, 2050mm width, 1170mm roof height and 2750mm wheelbase. Short sculpted front hood between raised wheel arches, visibly painted hood ahead of the windshield. Raked conventional windshield begins just behind front axle. Real A-pillars, black roof, two separate side windows with seals, exterior mirrors on stalks, proper door shut lines and flush door handles. Two adult-sized seats, roof apex between axles, graceful flying buttresses framing a substantial mid-engine rear deck. Broad muscular rear haunches. Forged dark silver Y-spoke wheels 20 inch front and 21 rear, realistic tire sidewalls, carbon ceramic brakes, subtle gold calipers. 
+
+Use image 1 for rich metallic cobalt blue paint and the face only. Adapt the BMW paired black kidney grilles into a low wide front fascia with slim angular twin white LED signatures. Use image 2 only for the raked trapezoidal geometry of deeply recessed air ducts ahead of the rear wheels and the precision creases on the hood. No aircraft parts, fins, bubble canopy, gold glass or external wing. No sedan proportions. 
+
+Real automotive launch photography. Long white overhead strip lights reflected across glossy paint and finely woven carbon fiber sills. Warm sunset rim lighting along the roof and wheel arches, cool shadowy ribbed steel hangar behind, satin concrete with subtle reflections and contact shadows. Crisp focus on the car, beautifully exposed blue, realistic imperfections. No text, no plates, no other vehicles or people.
+
+2. Film the flyover
+Switch to video generation. Watch for the jet coming from behind and check that the car keeps its shape.
+
+Create an ultra-photorealistic, cinematic 8-second automotive commercial in vertical 9:16 format, using the uploaded image as the exact opening frame and vehicle identity reference.
+
+VEHICLE CONSISTENCY — CRITICAL:
+Preserve the exact blue BMW hypercar from the reference image throughout the entire video. Maintain its precise body geometry, metallic cobalt blue paint, headlights, wheels, aerodynamic side intakes, black roof, windows and proportions.
+
+The vehicle must remain identical in every frame. No redesign, no transformation, no morphing, no additional aerodynamic components.
+
+SCENE AND MOTION:
+
+0.0–1.5 SECONDS
+Begin with the exact composition of the uploaded photograph. The hypercar is stationary at the entrance of the aircraft hangar. Its white LED headlights illuminate. The engine starts with a deep, powerful mechanical growl. The camera slowly approaches the front left corner. Realistic reflections move across the metallic paint.
+
+1.5–3.5 SECONDS
+The hypercar accelerates decisively forward, leaving the hangar entrance and entering the open airport runway. The camera moves smoothly backward and alongside the vehicle, maintaining a low front three-quarter tracking angle.
+
+The wheels rotate naturally with physically accurate acceleration. The rear suspension compresses slightly under acceleration. The camera maintains perfect focus on the car while the surrounding environment develops realistic directional motion blur.
+
+3.5–5.5 SECONDS
+The camera gradually moves lower, approximately 40 centimeters above the runway surface, tracking the accelerating hypercar.
+
+The hangar recedes naturally into the background. Warm late-afternoon sunlight creates spectacular moving reflections across the blue bodywork.
+
+A distant jet engine sound begins to build rapidly.
+
+5.5–7.2 SECONDS — THE HERO MOMENT
+A highly realistic, full-sized Lockheed Martin F-22 Raptor fighter jet approaches from BEHIND the moving car, flying in the SAME direction.
+
+The aircraft performs a spectacular low-altitude flyover above the runway, overtaking the hypercar at extremely high speed.
+
+The jet must have authentic F-22 geometry, matte grey stealth surfaces, twin outward-canted vertical stabilizers, angular wings and realistic engine exhaust distortion.
+
+For one brief cinematic moment, both the complete blue hypercar and the F-22 are clearly visible within the same vertical frame.
+
+The aircraft's shadow sweeps rapidly across the runway and the car. The powerful jet roar briefly dominates the engine sound.
+
+7.2–8.0 SECONDS
+The fighter jet disappears into the distance ahead of the car. The hypercar continues accelerating toward the horizon.
+
+Finish with a spectacular cinematic tracking shot of the blue hypercar, illuminated by golden sunlight.
+
+CAMERA AND VISUAL QUALITY:
+- One continuous, physically coherent cinematic shot.
+- Professional automotive tracking camera.
+- Realistic perspective and natural lens compression.
+- Premium luxury automotive commercial photography.
+- Photorealistic materials and physically accurate lighting.
+- Natural motion blur and realistic vehicle physics.
+- High dynamic range, deep blacks and rich metallic blue.
+- Subtle cinematic film grain.
+- Keep the vehicle fully visible throughout.
+- Vertical 9:16 composition optimized for YouTube Shorts.
+
+AUDIO:
+Authentic high-performance combustion engine startup, aggressive acceleration, realistic gear changes, tire noise, rushing air and a powerful cinematic fighter jet flyover.
+
+No music. No dialogue. No narration.
+
+STRICT NEGATIVE CONSTRAINTS:
+No vehicle transformation.
+No flying car.
+No wings appearing on the car.
+No changes to the vehicle design.
+No additional cars.
+No aircraft inside the hangar.
+No aircraft appearing before 5.5 seconds.
+No jet approaching head-on.
+No collisions.
+No explosions.
+No artificial speed lines.
+No science-fiction effects.
+No sudden scene changes.
+No crossfades.
+No text, captions or watermarks.
+
+The final result must look like an extraordinarily expensive real-world automotive commercial filmed with a real hypercar and a real fighter jet at a private airfield.
